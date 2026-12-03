@@ -2,46 +2,50 @@
  "alert": null,
  "archive_start": "2014",
  "gale": false,
- "gust_kt": 10,
+ "gust_kt": 12,
  "next_tides": [
   {
    "day": "today",
-   "time": "18:20",
+   "time": "07:10",
    "type": "high"
   },
   {
-   "day": "tomorrow",
-   "time": "00:25",
+   "day": "today",
+   "time": "12:40",
    "type": "low"
   }
  ],
  "note": null,
- "reading_time": "16:00",
+ "reading_time": "04:00",
  "season": "early December",
  "stale": false,
- "temp": 11.9,
+ "temp": 11.8,
  "tides_today": [
   {
-   "time": "06:05",
-   "type": "high"
-  },
-  {
-   "time": "11:30",
+   "time": "00:25",
    "type": "low"
   },
   {
-   "time": "18:20",
+   "time": "07:10",
+   "type": "high"
+  },
+  {
+   "time": "12:40",
+   "type": "low"
+  },
+  {
+   "time": "19:25",
    "type": "high"
   }
  ],
- "trend": "0.2°C warmer than last week",
- "typical_high": 12.6,
- "typical_low": 7.5,
- "updated_at": "2026-12-02T17:11:07Z",
- "updated_day": "Wed 2 Dec",
- "updated_local": "17:11",
- "water": "Good/Sufficient at Half Moon, Merrion Strand, Shelley Banks, Excellent elsewhere (tested 78–86d ago)",
+ "trend": "same as last week",
+ "typical_high": 12.5,
+ "typical_low": 7.4,
+ "updated_at": "2026-12-03T04:17:08Z",
+ "updated_day": "Thu 3 Dec",
+ "updated_local": "04:17",
+ "water": "Good/Sufficient at Half Moon, Merrion Strand, Shelley Banks, Excellent elsewhere (tested 79–87d ago)",
  "wave": 0.4,
- "wind_dir": "NW",
- "wind_kt": 8
+ "wind_dir": "WNW",
+ "wind_kt": 10
 }
