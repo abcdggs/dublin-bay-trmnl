@@ -16,7 +16,7 @@
   }
  ],
  "note": null,
- "reading_time": "15:00",
+ "reading_time": "16:00",
  "season": "mid-December",
  "stale": false,
  "temp": 11.1,
@@ -41,11 +41,11 @@
  "trend": "0.4°C cooler than last week",
  "typical_high": 11.26,
  "typical_low": 7.3,
- "updated_at": "2026-12-17T15:56:03Z",
+ "updated_at": "2026-12-17T16:29:19Z",
  "updated_day": "Thu 17 Dec",
- "updated_local": "15:56",
+ "updated_local": "16:29",
  "water": null,
- "wave": 2.0,
+ "wave": 2.2,
  "wind_dir": "SSE",
- "wind_kt": 25
+ "wind_kt": 26
 }
