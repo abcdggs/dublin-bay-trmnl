@@ -6,20 +6,20 @@
  "next_tides": [
   {
    "day": "today",
-   "time": "06:00",
-   "type": "high"
+   "time": "11:35",
+   "type": "low"
   },
   {
    "day": "today",
-   "time": "11:35",
-   "type": "low"
+   "time": "18:05",
+   "type": "high"
   }
  ],
  "note": null,
- "reading_time": "05:00",
+ "reading_time": "10:00",
  "season": "mid-December",
  "stale": false,
- "temp": 11.1,
+ "temp": 11.0,
  "tides_today": [
   {
    "time": "06:00",
@@ -34,14 +34,14 @@
    "type": "high"
   }
  ],
- "trend": "0.4°C cooler than last week",
+ "trend": "0.6°C cooler than last week",
  "typical_high": 11.1,
  "typical_low": 7.29,
- "updated_at": "2026-12-18T05:42:37Z",
+ "updated_at": "2026-12-18T10:29:01Z",
  "updated_day": "Fri 18 Dec",
- "updated_local": "05:42",
+ "updated_local": "10:29",
  "water": null,
- "wave": 1.1,
- "wind_dir": "SW",
- "wind_kt": 17
+ "wave": 0.5,
+ "wind_dir": "WSW",
+ "wind_kt": 19
 }
