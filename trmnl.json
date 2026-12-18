@@ -2,50 +2,46 @@
  "alert": null,
  "archive_start": "2014",
  "gale": false,
- "gust_kt": 22,
+ "gust_kt": 27,
  "next_tides": [
   {
-   "day": "tomorrow",
+   "day": "today",
    "time": "06:00",
    "type": "high"
   },
   {
-   "day": "tomorrow",
+   "day": "today",
    "time": "11:35",
    "type": "low"
   }
  ],
  "note": null,
- "reading_time": "23:00",
+ "reading_time": "00:00",
  "season": "mid-December",
  "stale": false,
- "temp": 11,
+ "temp": 10.7,
  "tides_today": [
   {
-   "time": "05:00",
+   "time": "06:00",
    "type": "high"
   },
   {
-   "time": "10:30",
+   "time": "11:35",
    "type": "low"
   },
   {
-   "time": "17:05",
+   "time": "18:05",
    "type": "high"
-  },
-  {
-   "time": "23:15",
-   "type": "low"
   }
  ],
- "trend": "0.7°C cooler than last week",
- "typical_high": 11.26,
- "typical_low": 7.3,
- "updated_at": "2026-12-17T23:44:10Z",
- "updated_day": "Thu 17 Dec",
- "updated_local": "23:44",
+ "trend": "0.8°C cooler than last week",
+ "typical_high": 11.1,
+ "typical_low": 7.29,
+ "updated_at": "2026-12-18T00:28:04Z",
+ "updated_day": "Fri 18 Dec",
+ "updated_local": "00:28",
  "water": null,
  "wave": 1.5,
  "wind_dir": "SW",
- "wind_kt": 16
+ "wind_kt": 19
 }
