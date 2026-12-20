@@ -19,7 +19,7 @@
  "reading_time": "19:00",
  "season": "mid-December",
  "stale": false,
- "temp": 11,
+ "temp": 11.0,
  "tides_today": [
   {
    "time": "01:15",
@@ -41,11 +41,11 @@
  "trend": "0.3°C cooler than last week",
  "typical_high": 10.9,
  "typical_low": 7.2,
- "updated_at": "2026-12-20T19:27:16Z",
+ "updated_at": "2026-12-20T19:58:38Z",
  "updated_day": "Sun 20 Dec",
- "updated_local": "19:27",
+ "updated_local": "19:58",
  "water": null,
  "wave": 0.8,
  "wind_dir": "W",
- "wind_kt": 17
+ "wind_kt": 18
 }
