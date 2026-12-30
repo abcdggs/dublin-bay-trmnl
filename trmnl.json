@@ -16,7 +16,7 @@
   }
  ],
  "note": null,
- "reading_time": "09:00",
+ "reading_time": "11:00",
  "season": "late December",
  "stale": false,
  "temp": 10,
@@ -38,14 +38,14 @@
    "type": "low"
   }
  ],
- "trend": "0.6°C cooler than last week",
+ "trend": "0.4°C cooler than last week",
  "typical_high": 10.6,
  "typical_low": 6.26,
- "updated_at": "2026-12-30T09:40:11Z",
+ "updated_at": "2026-12-30T11:47:16Z",
  "updated_day": "Wed 30 Dec",
- "updated_local": "09:40",
+ "updated_local": "11:47",
  "water": null,
- "wave": 0.7,
+ "wave": 0.9,
  "wind_dir": "SSW",
- "wind_kt": 17
+ "wind_kt": 16
 }
