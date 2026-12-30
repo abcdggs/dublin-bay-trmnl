@@ -2,7 +2,7 @@
  "alert": null,
  "archive_start": "2014",
  "gale": false,
- "gust_kt": 24,
+ "gust_kt": 25,
  "next_tides": [
   {
    "day": "today",
@@ -41,9 +41,9 @@
  "trend": "same as last week",
  "typical_high": 10.6,
  "typical_low": 6.26,
- "updated_at": "2026-12-30T01:25:48Z",
+ "updated_at": "2026-12-30T01:51:03Z",
  "updated_day": "Wed 30 Dec",
- "updated_local": "01:25",
+ "updated_local": "01:51",
  "water": null,
  "wave": 0.5,
  "wind_dir": "SW",
