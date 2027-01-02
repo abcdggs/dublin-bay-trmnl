@@ -2,7 +2,7 @@
  "alert": null,
  "archive_start": "2014",
  "gale": false,
- "gust_kt": 15,
+ "gust_kt": 19,
  "next_tides": [
   {
    "day": "today",
@@ -16,10 +16,10 @@
   }
  ],
  "note": null,
- "reading_time": "16:00",
+ "reading_time": "17:00",
  "season": "early January",
  "stale": false,
- "temp": 9.3,
+ "temp": 9.2,
  "tides_today": [
   {
    "time": "00:45",
@@ -38,14 +38,14 @@
    "type": "high"
   }
  ],
- "trend": "1.1°C cooler than last week",
+ "trend": "1.2°C cooler than last week",
  "typical_high": 10.5,
  "typical_low": 6.26,
- "updated_at": "2027-01-02T16:52:55Z",
+ "updated_at": "2027-01-02T17:10:55Z",
  "updated_day": "Sat 2 Jan",
- "updated_local": "16:52",
+ "updated_local": "17:10",
  "water": null,
  "wave": 0.5,
- "wind_dir": "NW",
- "wind_kt": 12
+ "wind_dir": "WNW",
+ "wind_kt": 15
 }
