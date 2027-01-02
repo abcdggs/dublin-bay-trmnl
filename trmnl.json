@@ -2,46 +2,50 @@
  "alert": null,
  "archive_start": "2014",
  "gale": false,
- "gust_kt": 24,
+ "gust_kt": 23,
  "next_tides": [
   {
-   "day": "tomorrow",
+   "day": "today",
+   "time": "07:30",
+   "type": "high"
+  },
+  {
+   "day": "today",
+   "time": "13:10",
+   "type": "low"
+  }
+ ],
+ "note": null,
+ "reading_time": "01:00",
+ "season": "early January",
+ "stale": false,
+ "temp": 9,
+ "tides_today": [
+  {
    "time": "00:45",
    "type": "low"
   },
   {
-   "day": "tomorrow",
    "time": "07:30",
-   "type": "high"
-  }
- ],
- "note": null,
- "reading_time": "22:00",
- "season": "early January",
- "stale": false,
- "temp": 9.6,
- "tides_today": [
-  {
-   "time": "06:25",
    "type": "high"
   },
   {
-   "time": "11:55",
+   "time": "13:10",
    "type": "low"
   },
   {
-   "time": "18:50",
+   "time": "19:55",
    "type": "high"
   }
  ],
- "trend": "1.0°C cooler than last week",
+ "trend": "1.6°C cooler than last week",
  "typical_high": 10.5,
  "typical_low": 6.26,
- "updated_at": "2027-01-01T22:12:23Z",
- "updated_day": "Fri 1 Jan",
- "updated_local": "22:12",
+ "updated_at": "2027-01-02T01:24:36Z",
+ "updated_day": "Sat 2 Jan",
+ "updated_local": "01:24",
  "water": null,
- "wave": 0.5,
- "wind_dir": "W",
- "wind_kt": 20
+ "wave": 0.4,
+ "wind_dir": "WNW",
+ "wind_kt": 19
 }
