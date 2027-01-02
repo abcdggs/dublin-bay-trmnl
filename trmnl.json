@@ -2,7 +2,7 @@
  "alert": null,
  "archive_start": "2014",
  "gale": false,
- "gust_kt": 23,
+ "gust_kt": 22,
  "next_tides": [
   {
    "day": "today",
@@ -41,11 +41,11 @@
  "trend": "1.6°C cooler than last week",
  "typical_high": 10.5,
  "typical_low": 6.26,
- "updated_at": "2027-01-02T01:24:36Z",
+ "updated_at": "2027-01-02T01:56:47Z",
  "updated_day": "Sat 2 Jan",
- "updated_local": "01:24",
+ "updated_local": "01:56",
  "water": null,
  "wave": 0.4,
  "wind_dir": "WNW",
- "wind_kt": 19
+ "wind_kt": 18
 }
